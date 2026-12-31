@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bero-studio": {
+      "type": "http",
+      "url": "https://studio.bero.land/mcp"
+    }
+  }
+}
